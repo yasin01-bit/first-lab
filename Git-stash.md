@@ -27,3 +27,8 @@ git stash pop      # get your changes back
 - For longer breaks, a "work in progress" commit on your branch is harder to forget or lose.
 
 
+
+- git status =                    what branch am I on, and what's unfinished?
+- git stash list =                did I put anything away?
+- git stash show -p stash@{0}  =  what's in the latest stash?
+
