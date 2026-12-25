@@ -11,15 +11,13 @@ git switch -       # come back to your branch
 git stash pop      # get your changes back
 ```
 
-## Useful commands
-
-| Command | What it does |
-| --- | --- |
-| `git stash` | Stash changes to tracked files |
-| `git stash -u` | Also stash new, untracked files |
-| `git stash list` | Show all stashes, newest first |
-| `git stash pop` | Restore the latest stash and remove it |
-| `git stash apply` | Restore the latest stash and keep it |
+```bash
+git stash          # I put my uncommitted changes away
+git switch main    # I go and do something else
+git switch -       # I come back to my branch
+git stash apply    # I bring my changes back
+git stash drop     # I remove it from the stash list
+```
 
 ## Tips
 
@@ -28,7 +26,4 @@ git stash pop      # get your changes back
 
 
 
-- git status =                    what branch am I on, and what's unfinished?
-- git stash list =                did I put anything away?
-- git stash show -p stash@{0}  =  what's in the latest stash?
 
